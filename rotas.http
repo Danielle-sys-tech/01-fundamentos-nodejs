@@ -1,0 +1,24 @@
+# home
+
+GET http://localhost:3000/
+
+###
+#lista de usuarios
+GET http://localhost:3000/users
+
+###
+#Cadastro de usuarios 
+POST http://localhost:3000/users
+
+###
+#atualizar usuario
+
+PUT http://localhost:3000/users/45
+
+###
+#excluir usuario
+
+DELETE http://localhost:3000/users/45
+
+###
+GET http://localhost:3000/users/45/pedidos/345b
